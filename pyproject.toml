@@ -1,0 +1,7 @@
+[project]
+name = "innopolis-study"
+version = "0.1.0"
+description = "Project for homeworks"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
